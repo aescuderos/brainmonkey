@@ -351,9 +351,17 @@ compaction and asks for one-time web permission. It loads the saved tool
 settings at startup. Its commands are `/help`, `/thought`, `/new` and `/quit`.
 
 The full test suite expects the original packaged plugins, including specific
-package identities, and is not a clean-checkout smoke test. To run it in an
-environment containing those original packages:
+package identities. Those packages are not published in these source
+repositories, and locally rebuilt archives may have different identities.
+To run the full suite in an environment containing the original packages:
 
 ```sh
 python3 -m unittest -v
+```
+
+For a clean source checkout, a focused packaging smoke test needs no plugin
+archives or extra Python dependencies:
+
+```sh
+python3 -m unittest -q test_plugins.PluginTests.test_build_omits_git_metadata_from_plugin_source
 ```
