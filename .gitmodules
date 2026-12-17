@@ -1,0 +1,15 @@
+[submodule "plugin_sources/ebook"]
+	path = plugin_sources/ebook
+	url = https://github.com/aescuderos/brainmonkey-plugin-ebook.git
+[submodule "plugin_sources/pdf"]
+	path = plugin_sources/pdf
+	url = https://github.com/aescuderos/brainmonkey-plugin-pdf.git
+[submodule "plugin_sources/speech"]
+	path = plugin_sources/speech
+	url = https://github.com/aescuderos/brainmonkey-plugin-speech.git
+[submodule "plugin_sources/web_search"]
+	path = plugin_sources/web_search
+	url = https://github.com/aescuderos/brainmonkey-plugin-web-search.git
+[submodule "plugin_sources/word_count"]
+	path = plugin_sources/word_count
+	url = https://github.com/aescuderos/brainmonkey-plugin-word-count.git

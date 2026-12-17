@@ -1,0 +1,9 @@
+__pycache__/
+.ocr-runtime/
+.deps/
+.voices/
+debug/
+assets/
+plugins/*.brainmonkeyplugin
+*.sqlite3
+*.sqlite3-*
